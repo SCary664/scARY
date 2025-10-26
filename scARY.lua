@@ -1,0 +1,1 @@
+gist.githubusercontent.com/Defy-cloud/a5f5818a67733f422a4276b27351352c/raw/82c1e197a777e407e78518e087857815a412f6d1/Steal%2520a%2520Brainrot.lua
